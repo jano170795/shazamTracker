@@ -9,10 +9,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.shztrk</groupId>
-    <artifactId>shazamTrk</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
-    <name>shazamTrk</name>
-    <description>shazamTrk</description>
+    <artifactId>shazamtrk</artifactId>
+    <version>0.0.1</version>
+    <name>shazamtrk</name>
+    <description>shazamtrk</description>
     <url/>
     <licenses>
         <license/>
